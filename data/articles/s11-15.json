@@ -1,0 +1,308 @@
+{
+ "S11": [
+  {
+   "title": "Prompt Injection & Jailbreak Attacks: A Simple Guide to LLM Security",
+   "author": "Tarunvoff",
+   "url": "https://medium.com/@tarunvoff/prompt-injection-jailbreak-attacks-a-simple-guide-to-llm-security-0fc6f16c8774",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "covers": [
+    "prompt injection attacks (direct and indirect)",
+    "jailbreaks",
+    "constraining inputs and outputs (guardrails, detection)",
+    "robust prompt engineering"
+   ],
+   "why": "Simple explanation of how injection/jailbreaks work and the layered defenses against them."
+  },
+  {
+   "title": "Safety best practices (OpenAI API docs)",
+   "author": "OpenAI docs",
+   "url": "https://developers.openai.com/api/docs/guides/safety-best-practices",
+   "medium": false,
+   "memberOnly": false,
+   "verified": "browser",
+   "covers": [
+    "content moderation APIs",
+    "adding end-user IDs to requests (safety_identifier)",
+    "adversarial testing / red teaming",
+    "robust prompt engineering",
+    "know your users (KYC)",
+    "constraining inputs and outputs",
+    "human in the loop",
+    "communicating limitations incl. bias"
+   ],
+   "why": "NON-MEDIUM. Short official checklist whose headings map almost 1:1 to the roadmap's safety topics; no Medium piece covers moderation API + end-user IDs."
+  },
+  {
+   "title": "OWASP Top 10 for LLMs: What Every Beginner in AI Cybersecurity Must Know",
+   "author": "Yamini Yadav",
+   "url": "https://infosecwriteups.com/owasp-top-10-for-llms-what-every-beginner-in-ai-cybersecurity-must-know-4e83729725f6",
+   "medium": true,
+   "memberOnly": true,
+   "verified": "browser",
+   "covers": [
+    "OWASP Top 10 for LLM apps",
+    "prompt injection attacks",
+    "security and privacy concerns (sensitive info disclosure, data poisoning, excessive agency)"
+   ],
+   "why": "Beginner-targeted, plain-English walk through all 10 OWASP LLM risks; the broad anchor for this section."
+  },
+  {
+   "title": "Is my AI model biased? A brief overview of AI Fairness",
+   "author": "Rajat Roy",
+   "url": "https://iamrajatroy.medium.com/is-my-ai-model-biased-a-brief-overview-of-ai-fairness-252a912e5f14",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "extra": true,
+   "covers": [
+    "Bias and Fairness"
+   ],
+   "why": "Short, plain overview of what bias and fairness mean in AI (2022, general AI)."
+  },
+  {
+   "title": "Responsible AI: Measuring and Explaining LLM's Fairness and Bias",
+   "author": "Sulbha Jain",
+   "url": "https://sulbhajain.medium.com/responsible-ai-measuring-and-explaining-llms-fairness-and-bias-9b5196dd6222",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "extra": true,
+   "covers": [
+    "Bias and Fairness"
+   ],
+   "why": "The same idea applied to LLMs specifically; a bit more technical."
+  }
+ ],
+ "S12": [
+  {
+   "title": "What is LLM Observability? The Complete Guide (2026)",
+   "author": "Arindam Majumder",
+   "url": "https://levelup.gitconnected.com/what-is-llm-observability-the-complete-guide-2026-e2fd2969b036",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "covers": [
+    "what LLM observability is",
+    "tracing & logging LLM calls",
+    "cost and latency monitoring",
+    "production monitoring",
+    "tool landscape"
+   ],
+   "why": "Recent, broad overview that explains the concepts before naming tools."
+  },
+  {
+   "title": "Your Practical Guide to LLM Observability with Langfuse",
+   "author": "Vishnu Sivan",
+   "url": "https://codemaker2016.medium.com/your-practical-guide-to-llm-observability-with-langfuse-85644f35a4ca",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "covers": [
+    "Langfuse",
+    "tracing (traces, spans, generations)",
+    "token/cost tracking",
+    "sessions and user IDs"
+   ],
+   "why": "Hands-on walkthrough with an open-source tool so traces/costs become concrete."
+  },
+  {
+   "title": "Top LLM Observability Platforms in 2026",
+   "author": "Data Science Collective",
+   "url": "https://medium.com/data-science-collective/top-llm-observability-platforms-in-2026-2c1c37619766",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "covers": [
+    "LangSmith",
+    "Langfuse",
+    "Arize Phoenix",
+    "Helicone (likely)",
+    "choosing a tool"
+   ],
+   "why": "2026 side-by-side of the platforms the roadmap names, to see when to pick which."
+  }
+ ],
+ "S13": [
+  {
+   "title": "A Guide to Evaluating LLM Applications: From “Vibe Check” to Production-Grade Metrics",
+   "author": "Anandhu Krishna",
+   "url": "https://medium.com/@anandhukrishna091/a-guide-to-evaluating-llm-applications-from-vibe-check-to-production-grade-metrics-3bfe5db30a32",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "covers": [
+    "deterministic (code-based) evals",
+    "model-based evals (LLM-as-a-judge)",
+    "human evals",
+    "evaluation metrics",
+    "layered eval pyramid"
+   ],
+   "why": "Starts from the 'vibe check' a beginner already does and builds up to the deterministic -> judge -> human layers."
+  },
+  {
+   "title": "Ragas vs DeepEval: Measuring Faithfulness and Response Relevancy in RAG Evaluation",
+   "author": "Sachin Jha",
+   "url": "https://medium.com/@sjha979/ragas-vs-deepeval-measuring-faithfulness-and-response-relevancy-in-rag-evaluation-2b3a9984bc77",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "covers": [
+    "RAGAS",
+    "DeepEval",
+    "faithfulness",
+    "answer/response relevancy",
+    "LLM-as-a-judge metrics"
+   ],
+   "why": "Covers both named tools and the two core metrics in one small, concrete experiment."
+  },
+  {
+   "title": "Building LLM Evals That Actually Catch Regressions",
+   "author": "Jayakrishnan M",
+   "url": "https://medium.com/ai-by-design/building-llm-evals-that-actually-catch-regressions-40541b8f4357",
+   "medium": true,
+   "memberOnly": true,
+   "verified": "browser",
+   "covers": [
+    "regression testing prompts/LLM apps",
+    "eval sets (golden sets)",
+    "running evals in CI (smoke vs full evals, score thresholds)"
+   ],
+   "why": "Fills the regression/CI gap: how to turn evals into a gate that fails when quality drops."
+  }
+ ],
+ "S14": [
+  {
+   "title": "How to Build a Multimodal AI Assistant That Sees and Hears (with Hugging Face)",
+   "author": "Ricardo Garcês",
+   "url": "https://pub.towardsai.net/how-to-build-a-multimodal-ai-assistant-that-sees-and-hears-with-hugging-face-80251cbd4b6b",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "covers": [
+    "multimodal models on Hugging Face",
+    "image understanding",
+    "speech-to-text / audio processing",
+    "text-to-speech (likely)"
+   ],
+   "why": "Hands-on build combining vision and speech with open Hugging Face models."
+  },
+  {
+   "title": "Getting Started with Google Nano Banana: Text-to-Image and Image-to-Image Generation in Node.js",
+   "author": "Sonal Dhiman",
+   "url": "https://medium.com/@sonaldhiman2605/getting-started-with-google-nano-banana-text-to-image-and-image-to-image-generation-in-node-js-ae60030079f8",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "covers": [
+    "image generation",
+    "Gemini image (Nano Banana)",
+    "image-to-image editing"
+   ],
+   "why": "Beginner 'getting started' for the Gemini image API; check model ID against ai.google.dev as names change."
+  },
+  {
+   "title": "Multimodal AI: Connecting Text, Vision, and Audio in Real Products",
+   "author": "Jyoti Dabass",
+   "url": "https://medium.com/tech-ai-made-easy/multimodal-ai-connecting-text-vision-and-audio-in-real-products-8548a5f2876d",
+   "medium": true,
+   "memberOnly": true,
+   "verified": "browser",
+   "covers": [
+    "multimodal use cases",
+    "image understanding",
+    "audio processing",
+    "how text/vision/audio combine in products"
+   ],
+   "why": "Use-case-first overview from a publication aimed at making AI easy."
+  },
+  {
+   "title": "The 1-Million-Token Challenge: A Hands-On Guide to Analyzing a Full Video with Gemini 2.5 Pro",
+   "author": "Imran Khan",
+   "url": "https://medium.com/google-cloud/the-1-million-token-challenge-a-hands-on-guide-to-analyzing-a-full-video-with-gemini-2-5-pro-06f1435e1858",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "extra": true,
+   "covers": [
+    "Video Understanding"
+   ],
+   "why": "Hands-on: give a whole video to Gemini and ask questions about it."
+  },
+  {
+   "title": "Mastering Multimodal AI with LangChain",
+   "author": "Deepak Kamboj",
+   "url": "https://medium.com/@deepakkamboj/mastering-multimodal-ai-with-langchain-58c7fd0ed2d2",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "extra": true,
+   "covers": [
+    "LangChain for Multimodal Apps"
+   ],
+   "why": "Images and text together in LangChain."
+  }
+ ],
+ "S15": [
+  {
+   "title": "AI Coding Agents & Assistants: How to Choose the Right AI Coding Tool",
+   "author": "proflead",
+   "url": "https://medium.com/@proflead/ai-coding-agents-assistants-how-to-choose-the-right-ai-coding-tool-16c4eadd6542",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "covers": [
+    "what AI coding assistants vs agents are",
+    "Cursor",
+    "Claude Code",
+    "Codex",
+    "Gemini CLI",
+    "choosing a tool"
+   ],
+   "why": "Explains the categories of tools first, then how to pick one."
+  },
+  {
+   "title": "Coding Agent Harness Comparison 2026: Claude Code, Codex, Amp, OpenCode, Gemini CLI, Pi, Command Code, Factory, and Aider",
+   "author": "Ritza Editor",
+   "url": "https://medium.com/tech-stackups/coding-agent-harness-comparison-2026-claude-code-codex-amp-opencode-gemini-cli-pi-command-ba441d499bc3",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "covers": [
+    "Claude Code",
+    "OpenAI Codex",
+    "OpenCode",
+    "Gemini CLI",
+    "comparisons"
+   ],
+   "why": "2026 comparison of the terminal agents, including OpenCode which most comparisons skip."
+  },
+  {
+   "title": "Claude Code Made Simple: A Friendly Guide With Real Examples",
+   "author": "Dewasheesh Rana",
+   "url": "https://medium.com/@dewasheesh.rana/claude-code-made-simple-a-friendly-guide-with-real-examples-b223cf9a5076",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "covers": [
+    "Claude Code",
+    "how to use coding agents well (CLAUDE.md, planning, reviewing changes)"
+   ],
+   "why": "Friendly, example-driven intro to actually using one agent well."
+  },
+  {
+   "title": "From Idea to App: My First Dive into Replit Agent's Rapid Web Development Magic",
+   "author": "Lara Bowers",
+   "url": "https://larabowers.medium.com/from-idea-to-app-my-first-dive-into-replit-agents-rapid-web-development-magic-7f2ce42d1993",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "extra": true,
+   "covers": [
+    "Replit"
+   ],
+   "why": "A first-timer's walkthrough of building an app with Replit Agent (2024)."
+  }
+ ]
+}

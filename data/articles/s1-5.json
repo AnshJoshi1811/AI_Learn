@@ -1,0 +1,303 @@
+{
+ "S1": [
+  {
+   "title": "20 AI Terms Every Engineer Must Know in 2026",
+   "author": "Adil Shamim",
+   "url": "https://adilshamim8.medium.com/20-ai-terms-every-engineer-must-know-in-2026-aa396f70fb42",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "covers": [
+    "LLM",
+    "Training vs inference",
+    "Embeddings",
+    "Vector DBs",
+    "RAG",
+    "AI agents",
+    "Context window",
+    "Fine-tuning",
+    "Prompt engineering"
+   ],
+   "why": "Recent engineer-oriented glossary of the core vocabulary in one place; exact term list not confirmed (AGI / context engineering may be missing)."
+  },
+  {
+   "title": "What Is an AI Engineer? And What Do They Actually Do?",
+   "author": "Alicia Jinhui Qu",
+   "url": "https://medium.com/@alicia.jinhui.qu/what-is-an-ai-engineer-and-what-do-they-actually-do-e91700399343",
+   "medium": true,
+   "memberOnly": true,
+   "verified": "browser",
+   "covers": [
+    "What is an AI Engineer",
+    "Roles & responsibilities",
+    "Impact on product development"
+   ],
+   "why": "Plain-language overview of the job and day-to-day work, good first read."
+  },
+  {
+   "title": "AI Engineer vs ML Engineer: What's the Real Difference in 2026?",
+   "author": "Sebastian Buzdugan",
+   "url": "https://medium.com/@sebuzdugan/ai-engineer-vs-ml-engineer-whats-the-real-difference-in-2026-d58d51cf31dc",
+   "medium": true,
+   "memberOnly": true,
+   "verified": "browser",
+   "covers": [
+    "AI Engineer vs ML Engineer",
+    "Roles & responsibilities"
+   ],
+   "why": "Recent (2026) side-by-side: ML engineers build/train models, AI engineers build products on pre-trained models."
+  }
+ ],
+ "S2": [
+  {
+   "title": "LLMs Explained Simply: Tokens, Prompts, Temperature & Context Window",
+   "author": "Isha Shaw",
+   "url": "https://towardsdev.com/llms-explained-simply-tokens-prompts-temperature-context-window-9e94ea808ba5",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "covers": [
+    "Tokens",
+    "Context / context window",
+    "Temperature",
+    "How next-token prediction works"
+   ],
+   "why": "Beginner overview tying tokens, context window and temperature together in one piece."
+  },
+  {
+   "title": "LLM Settings Explained: Temperature, Max Tokens, Stop Sequences, Top P, Frequency Penalty, and Presence Penalty",
+   "author": "Mehmet Ozkaya",
+   "url": "https://mehmetozkaya.medium.com/llm-settings-explained-temperature-max-tokens-stop-sequences-top-p-frequency-penalty-and-04a9df257378",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "covers": [
+    "Temperature",
+    "Top-p",
+    "Repetition penalties (frequency/presence)",
+    "Max tokens / stop sequences"
+   ],
+   "why": "Walks through each API setting one by one; the only pick that clearly covers repetition penalties."
+  },
+  {
+   "title": "Temperature, Top-k, Top-p (Understanding LLM Parameters in Layman Terms)",
+   "author": "Sakshi",
+   "url": "https://medium.com/@SakshiScribbles/understanding-llm-parameters-in-layman-terms-34c07174305c",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "covers": [
+    "Temperature",
+    "Top-k",
+    "Top-p"
+   ],
+   "why": "Explicitly layman-level analogy explanation; fills the top-k gap."
+  }
+ ],
+ "S3": [
+  {
+   "title": "Prompt Engineering for Developers: The Ultimate Guide (With Examples)",
+   "author": "Hey Amit",
+   "url": "https://medium.com/codetodeploy/prompt-engineering-for-developers-the-ultimate-guide-with-examples-b38efa7fc6ad",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "covers": [
+    "Prompt anatomy",
+    "System prompting",
+    "Role & behavior",
+    "Constraints",
+    "Structured output / JSON",
+    "Few-shot",
+    "Chain-of-thought"
+   ],
+   "why": "Developer-focused broad overview with examples, including getting consistent JSON output."
+  },
+  {
+   "title": "Prompt Engineering for LLMs: Zero-Shot, Few-Shot, Reasoning, Decomposition & ReAct",
+   "author": "Suraj Pandey",
+   "url": "https://medium.com/@UlbertAO/prompt-engineering-for-llms-zero-shot-few-shot-reasoning-decomposition-react-96fc8ed96065",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "covers": [
+    "Zero-shot",
+    "Few-shot",
+    "Chain-of-thought",
+    "ReAct"
+   ],
+   "why": "Covers all four roadmap techniques in one article, including ReAct."
+  },
+  {
+   "title": "Understanding Function and Tool Calling in AI: A Beginner's Guide",
+   "author": "Naimalarain",
+   "url": "https://medium.com/@naimalarain13/understanding-function-and-tool-calling-in-ai-a-beginners-guide-3e5fe7bded0c",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "covers": [
+    "Function calling"
+   ],
+   "why": "Beginner-labeled explanation of the define-tool -> model emits JSON -> your code runs it loop."
+  },
+  {
+   "title": "Prompt Caching Explained: What It Is, What It Isn't, and When to Use It",
+   "author": "Michael Hannecke",
+   "url": "https://medium.com/@michael.hannecke/prompt-caching-explained-what-it-is-what-it-isnt-and-when-to-use-it-9f5c6fce7bdb",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "covers": [
+    "Prompt caching",
+    "Streaming responses (how it relates to caching / time-to-first-token)"
+   ],
+   "why": "Clears up common misconceptions about caching and touches on streaming latency; optional 4th pick to fill the model-interaction gap."
+  }
+ ],
+ "S4": [
+  {
+   "title": "Prompt Engineering vs Context Engineering Explained",
+   "author": "Tahir",
+   "url": "https://medium.com/@tahirbalarabe2/prompt-engineering-vs-context-engineering-explained-ce2f37179061",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "covers": [
+    "Context vs prompt engineering",
+    "Context layer / context sources",
+    "State & history"
+   ],
+   "why": "Simple framing of prompt engineering as a subset of context engineering, with a comparison table."
+  },
+  {
+   "title": "Context Engineering Strategies for AI Agents: A Developer's Guide",
+   "author": "Zilliz",
+   "url": "https://medium.com/@zilliz_learn/context-engineering-strategies-for-ai-agents-a-developers-guide-6fc31531bfad",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "covers": [
+    "RAG & dynamic filters (select)",
+    "Memory systems (write)",
+    "Context compaction (compress)",
+    "Context isolation (isolate)",
+    "Multi-agent context sharing",
+    "Long-context processing"
+   ],
+   "why": "Organized around the Write/Select/Compress/Isolate framework, which maps onto most roadmap subtopics."
+  },
+  {
+   "title": "How Context Goes Wrong in AI Agents",
+   "author": "Karthiknadar",
+   "url": "https://pub.towardsai.net/how-context-goes-wrong-in-ai-agents-45ec0fd381ca",
+   "medium": true,
+   "memberOnly": true,
+   "verified": "browser",
+   "covers": [
+    "Context failure modes: poisoning, distraction, confusion, clash"
+   ],
+   "why": "Focused on the four named failure modes the roadmap lists."
+  }
+ ],
+ "S5": [
+  {
+   "title": "Open Source vs Closed Source LLM",
+   "author": "Mohit Tayal",
+   "url": "https://pub.towardsai.net/open-source-vs-closed-source-llm-78d16ecdbbaf",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "covers": [
+    "Pre-trained models",
+    "Closed vs open-source models",
+    "Self-hosted models",
+    "Choosing the right model"
+   ],
+   "why": "Intro-level trade-off overview (cost, privacy, control, performance); model names in it may be dated."
+  },
+  {
+   "title": "Running AI Models Locally: A Practical Guide to LM Studio and Ollama",
+   "author": "Srikanth Naidu Channamsetti",
+   "url": "https://medium.com/@qkdvz/running-ai-models-locally-a-practical-guide-to-lm-studio-and-ollama-495d001728e0",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "covers": [
+    "Running locally with Ollama",
+    "Running locally with LM Studio",
+    "Open models (Llama, Qwen, Mistral, Gemma etc.)"
+   ],
+   "why": "Hands-on comparison of the two local tools: LM Studio as the GUI starter, Ollama as the scriptable backend."
+  },
+  {
+   "title": "Quickstart Python Examples for OpenAI, Anthropic Claude, Gemini, DeepSeek, Groq, Ollama, and LM Studio",
+   "author": "Vivart Pandey",
+   "url": "https://vivart.medium.com/quickstart-python-examples-for-openai-anthropic-claude-gemini-deepseek-groq-ollama-and-lm-9a9995571b41",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "covers": [
+    "Calling models via APIs/SDKs",
+    "Claude Messages API",
+    "Gemini API",
+    "OpenAI-compatible APIs",
+    "Ollama / LM Studio as local API endpoints"
+   ],
+   "why": "Side-by-side minimal code for each provider; may predate the OpenAI Responses API."
+  },
+  {
+   "title": "Getting Started with Hugging Face: Open Source Models & Hands-On with Transformers",
+   "author": "Tasneem Koushar",
+   "url": "https://medium.com/@imatasneemkoushar/getting-started-with-hugging-face-open-source-models-hands-on-with-transformers-795213f3f448",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "covers": [
+    "Hugging Face Hub",
+    "Tasks / pipelines",
+    "Transformers library"
+   ],
+   "why": "Beginner intro to finding and running models from the Hub; optional 4th pick (Transformers.js not covered)."
+  },
+  {
+   "title": "A practical guide to OpenRouter: Unified LLM APIs, model routing, and real-world use",
+   "author": "Miles K.",
+   "url": "https://medium.com/@milesk_33/a-practical-guide-to-openrouter-unified-llm-apis-model-routing-and-real-world-use-d3c4c07ed170",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "extra": true,
+   "covers": [
+    "OpenRouter",
+    "OpenAI-compatible APIs"
+   ],
+   "why": "One API key, many models: what OpenRouter is and how to call it."
+  },
+  {
+   "title": "OpenAI Responses API vs Chat Completions: What Actually Changed?",
+   "author": "Sanath Goutham",
+   "url": "https://medium.com/@sanathgoutham/openai-responses-api-vs-chat-completions-what-actually-changed-eeee86aff216",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "extra": true,
+   "covers": [
+    "OpenAI Response API"
+   ],
+   "why": "Explains OpenAI's newer Responses API by comparing it with the older Chat Completions API."
+  },
+  {
+   "title": "Run Models in the Browser With Transformers.js",
+   "author": "Chris McKenzie",
+   "url": "https://medium.com/@kenzic/run-models-in-the-browser-with-transformers-js-2d0983ba3ce9",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "extra": true,
+   "covers": [
+    "Transformers.js"
+   ],
+   "why": "Short hands-on intro to running Hugging Face models in JavaScript. From 2023, so check the current docs for exact package names."
+  }
+ ]
+}

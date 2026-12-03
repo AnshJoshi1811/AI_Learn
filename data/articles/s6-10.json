@@ -1,0 +1,332 @@
+{
+ "S6": [
+  {
+   "title": "Vector Embeddings 101: The Ultimate Beginner's Guide with Real-World Use Cases",
+   "author": "Arvind Kumar",
+   "url": "https://codefarm0.medium.com/vector-embeddings-101-the-ultimate-beginners-guide-with-real-world-use-cases-fdba8c7692cf",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "covers": [
+    "what embeddings are",
+    "use cases (semantic search, recommendations, etc.)"
+   ],
+   "why": "Broad overview pitched at total beginners, focused on intuition plus real-world uses."
+  },
+  {
+   "title": "Introduction to Embeddings with OpenAI API: A Beginner's Guide",
+   "author": "Ola Oyefolu",
+   "url": "https://medium.com/@laoluoyefolu/introduction-to-embeddings-with-openai-api-a-beginners-guide-e6af6fff141c",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "covers": [
+    "OpenAI embeddings API",
+    "semantic search",
+    "recommendation system",
+    "use cases (search, clustering, classification, anomaly detection)"
+   ],
+   "why": "Hands-on first contact with a real embedding API, with semantic search and a small recommender."
+  },
+  {
+   "title": "The Complete Guide to Choosing Embedding Models for RAG Applications",
+   "author": "MahendraMedapati",
+   "url": "https://pub.towardsai.net/the-complete-guide-to-choosing-embedding-models-for-rag-applications-900f5de483be",
+   "medium": true,
+   "memberOnly": true,
+   "verified": "browser",
+   "covers": [
+    "embedding models",
+    "OpenAI text-embedding-3 small vs large",
+    "Sentence Transformers / Hugging Face models",
+    "context length and cost trade-offs"
+   ],
+   "why": "Sep 2025 guide to picking a model (hosted API vs open Sentence Transformers) with cost examples."
+  },
+  {
+   "title": "Which Embedding Model Should You Use? A Scenario-Based Guide",
+   "author": "Deepak",
+   "url": "https://deepakjais.medium.com/which-embedding-model-should-you-use-a-scenario-based-guide-f3493869f305",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "extra": true,
+   "covers": [
+    "Gemini embedding",
+    "Cohere",
+    "Jina",
+    "Open AI Embeddings API"
+   ],
+   "why": "Picks an embedding model by situation; compares OpenAI, Gemini, Cohere, Jina and open models."
+  }
+ ],
+ "S7": [
+  {
+   "title": "Vector Databases 101: A Beginner's Guide to Vector Search and Indexing",
+   "author": "Afaque Umer",
+   "url": "https://pub.towardsai.net/vector-databases-101-a-beginners-guide-to-building-ai-driven-applications-ad89749cac1c",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "covers": [
+    "purpose of vector DBs",
+    "indexing embeddings",
+    "vector search basics"
+   ],
+   "why": "Intro-level overview of why vector DBs exist and how indexing/search work."
+  },
+  {
+   "title": "Choosing the Right Vector Database: OpenSearch vs Pinecone vs Qdrant vs Weaviate vs Milvus vs Chroma vs pgvector",
+   "author": "Elisheba Builds",
+   "url": "https://medium.com/@elisheba.t.anderson/choosing-the-right-vector-database-opensearch-vs-pinecone-vs-qdrant-vs-weaviate-vs-milvus-vs-037343926d7e",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "covers": [
+    "popular vector DBs: Pinecone, Qdrant, Weaviate, Chroma, pgvector (plus Milvus, OpenSearch)",
+    "when to pick which"
+   ],
+   "why": "Side-by-side tour of the main options with plain 'pick this if...' guidance."
+  },
+  {
+   "title": "HNSW for Vector Databases Explained",
+   "author": "Siddharth Jain",
+   "url": "https://medium.com/@sidjain1412/hnsw-for-vector-databases-explained-dcda67dd0664",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "covers": [
+    "HNSW indexing",
+    "approximate nearest neighbor",
+    "cosine similarity / L2 distance",
+    "top-k search"
+   ],
+   "why": "Dec 2025 plain-language walk through the most common index and how top-k similarity search uses it."
+  },
+  {
+   "title": "What the Heck is LanceDB?",
+   "author": "Shawn Gordon",
+   "url": "https://progrockrec.medium.com/what-the-heck-is-lancedb-12ae38ab248d",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "extra": true,
+   "covers": [
+    "LanceDB"
+   ],
+   "why": "Plain intro to LanceDB, an embedded vector DB that runs inside your app (2023)."
+  },
+  {
+   "title": "How to Implement Vector Search in MongoDB Using Vector Embeddings (Step-by-Step Guide)",
+   "author": "Ravi Sharma",
+   "url": "https://medium.com/@ravisharma23523/how-to-implement-vector-search-in-mongodb-using-vector-embeddings-step-by-step-guide-d847e567ddf0",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "extra": true,
+   "covers": [
+    "MongoDB Atlas"
+   ],
+   "why": "Step-by-step vector search in MongoDB Atlas."
+  }
+ ],
+ "S8": [
+  {
+   "title": "RAG explained for beginners: build your first retrieval-augmented generation system",
+   "author": "Mealer Mike",
+   "url": "https://medium.com/@mealermed/rag-explained-for-beginners-build-your-first-retrieval-augmented-generation-system-035d0ca4327f",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "covers": [
+    "what RAG is",
+    "pipeline: chunking, embedding, vector database, retrieval, generation",
+    "building a first RAG system"
+   ],
+   "why": "Beginner overview that walks the full pipeline end to end."
+  },
+  {
+   "title": "Easily Explained: RAG vs. Fine-Tuning in LLMs",
+   "author": "Nour Eldin Alaa",
+   "url": "https://medium.com/@nour_badr/easily-explained-rag-vs-fine-tuning-in-llms-f5df5c5d6342",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "covers": [
+    "RAG vs fine-tuning",
+    "RAG use cases (fresh/changing data)"
+   ],
+   "why": "Short, plain-language comparison of when to retrieve vs when to train."
+  },
+  {
+   "title": "RAG Frameworks Made Simple: LangChain, LLaMA Index, Haystack, and More",
+   "author": "Sriarun Marimuthu",
+   "url": "https://medium.com/@msriarunm/rag-frameworks-made-simple-langchain-llama-index-haystack-and-more-9772aae5f34e",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "covers": [
+    "ways to implement RAG",
+    "LangChain",
+    "LlamaIndex",
+    "Haystack"
+   ],
+   "why": "Beginner-friendly map of the main RAG frameworks and what each is good for."
+  },
+  {
+   "title": "RAGFlow (official GitHub README)",
+   "author": "infiniflow",
+   "url": "https://github.com/infiniflow/ragflow",
+   "medium": false,
+   "memberOnly": false,
+   "verified": "browser",
+   "extra": true,
+   "covers": [
+    "RAGFlow"
+   ],
+   "why": "No good Medium post exists; the README's \"What is RAGFlow\" and \"Get Started\" sections are the clearest intro."
+  }
+ ],
+ "S9": [
+  {
+   "title": "Part 1: AI Agents Explained: A beginner's guide to how they work",
+   "author": "Vinod Rane",
+   "url": "https://medium.com/@vinodkrane/hey-there-a69c3d9a15b1",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "covers": [
+    "what agents are",
+    "agent use cases",
+    "tools / function calling",
+    "agent vs workflow"
+   ],
+   "why": "Gentle intro to what makes something an agent, as part one of a series."
+  },
+  {
+   "title": "How to Build a Tool-Calling AI Agent Loop From Scratch in Python (No Framework)",
+   "author": "Karthik Upadrasta",
+   "url": "https://levelup.gitconnected.com/how-to-build-a-tool-calling-ai-agent-loop-from-scratch-in-python-no-framework-383e94aaf4e2",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "covers": [
+    "manual implementation (agent loop by hand)",
+    "tools & function calling",
+    "reason-act-observe loop (ReAct-style)",
+    "OpenAI and Anthropic message formats"
+   ],
+   "why": "Recent, step-by-step build of the agent loop in plain Python, so frameworks stop feeling like magic."
+  },
+  {
+   "title": "The State of AI Agent Frameworks: Comparing LangGraph, OpenAI Agent SDK, Google ADK, and AWS Bedrock Agents",
+   "author": "Roberto Infante",
+   "url": "https://medium.com/@roberto.g.infante/the-state-of-ai-agent-frameworks-comparing-langgraph-openai-agent-sdk-google-adk-and-aws-d3e52a497720",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "covers": [
+    "OpenAI Agents SDK",
+    "Google ADK",
+    "multi-agent systems / handoffs",
+    "choosing a framework"
+   ],
+   "why": "One-stop comparison of the SDKs on the roadmap so the learner knows what each is for."
+  },
+  {
+   "title": "Build Your First AI Agent in Python: A Hands-On Guide to the Claude Agent SDK",
+   "author": "Geeta Kakrani",
+   "url": "https://medium.com/google-developer-experts/build-your-first-ai-agent-in-python-a-hands-on-guide-to-the-claude-agent-sdk-cb5ba3239dcf",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "extra": true,
+   "covers": [
+    "Claude Agent SDK"
+   ],
+   "why": "Your first agent with the Claude Agent SDK."
+  },
+  {
+   "title": "Building an AI Agent with Vertex AI Agent Builder (Part 1)",
+   "author": "Thu Ya Kyaw",
+   "url": "https://medium.com/google-cloud/building-an-ai-agent-with-vertex-ai-agent-builder-part-1-ad40246b7609",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "extra": true,
+   "covers": [
+    "Vertex AI Agent Builder"
+   ],
+   "why": "Google Cloud's no-code agent builder, walked through. From 2024; Google has renamed parts of the console since."
+  }
+ ],
+ "S10": [
+  {
+   "title": "Model Context Protocol (MCP): A Beginner's Guide",
+   "author": "Alaa Dania Adimi",
+   "url": "https://medium.com/infinitgraph/model-context-protocol-mcp-a-beginners-guide-d7977b52570a",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "covers": [
+    "what MCP is and why",
+    "MCP host, client, server",
+    "tools/resources/prompts"
+   ],
+   "why": "Beginner overview of the 'USB-C for AI' idea and the three roles."
+  },
+  {
+   "title": "MCP Stdio Vs Streamable Http",
+   "author": "Naman Kalra",
+   "url": "https://medium.com/@namankalrabhiwani54/mcp-stdio-vs-streamable-http-d17974cc92a8",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "covers": [
+    "transport layer: stdio vs streamable HTTP",
+    "local vs remote servers"
+   ],
+   "why": "Focused explainer on the two transports and when each fits (local subprocess vs remote server)."
+  },
+  {
+   "title": "How to Build an MCP Server in Python (2025)",
+   "author": "Paolo Perrone",
+   "url": "https://medium.com/data-science-collective/build-your-first-mcp-server-in-15-minutes-complete-code-d63f85c0ce79",
+   "medium": true,
+   "memberOnly": true,
+   "verified": "browser",
+   "covers": [
+    "building an MCP server (Python SDK)",
+    "connecting it to a host/client"
+   ],
+   "why": "Short, complete-code walkthrough of a first server."
+  },
+  {
+   "title": "MCP Clients… build it right",
+   "author": "Shakti Pawar",
+   "url": "https://shakti-pawar.medium.com/mcp-clients-build-it-right-b817a00538f3",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "extra": true,
+   "covers": [
+    "Building an MCP Client",
+    "MCP Client"
+   ],
+   "why": "The other side of MCP: how a client connects to servers and calls their tools."
+  },
+  {
+   "title": "What Are MCP Apps? A Developer Guide to Interactive AI Tools for Claude",
+   "author": "Ravi Kant Yadav",
+   "url": "https://medium.com/@ravikant1918/what-are-mcp-apps-a-developer-guide-to-interactive-ai-tools-for-claude-06992bc1e9f1",
+   "medium": true,
+   "memberOnly": false,
+   "verified": "browser",
+   "extra": true,
+   "covers": [
+    "Apps"
+   ],
+   "why": "What MCP Apps are: tools that show interactive UI inside the chat."
+  }
+ ]
+}
